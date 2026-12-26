@@ -673,7 +673,7 @@
           "followup_years": 14,
           "study": "ARIC and pooled prospective cohorts of HbA1c and cancer incidence",
           "study_type": "prospective-cohort",
-          "citation": "Joshu CE, Prizment AE, Dluzniewski PJ, et al. Glycated hemoglobin and cancer incidence and mortality in the Atherosclerosis Risk in Communities (ARIC) Study, 1990-2006. Int J Cancer 2012;131:1667-1677. doi:10.1002/ijc.27394 (PMID:22161729)",
+          "citation": "Joshu CE, Prizment AE, Dluzniewski PJ, et al. Glycated hemoglobin and cancer incidence and mortality in the Atherosclerosis Risk in Communities (ARIC) Study, 1990-2006. Int J Cancer 2012;131:1667-1677. doi:10.1002/ijc.27394 (PMID:22161730)",
           "verification_status": "approximate",
           "notes": "Higher HbA1c modestly associates with total and site-specific (colorectal, liver) cancer incidence in ARIC and pooled cohorts, with some evidence of a J-shape (elevated risk at very low HbA1c). The exact per-1% HR 1.07 (1.02-1.13) was not confirmed against one named ARIC table. Effect is small and confounded by obesity. Per-percentage-point HR converted with a general-population SD."
         },
@@ -3847,7 +3847,7 @@
           "followup_years": null,
           "study": "Baltimore Longitudinal Study of Aging and related work links a high energetic cost of walking to slower gait, fatigue and mobility limitation in older adults.",
           "study_type": "prospective-cohort",
-          "citation": "Schrack JA, et al. The role of energetic cost in the age-related slowing of gait speed. J Am Geriatr Soc. 2012;60(10):1811-1816. PMID:23035768",
+          "citation": "Schrack JA, et al. The role of energetic cost in the age-related slowing of gait speed. J Am Geriatr Soc. 2012;60(10):1811-1816. PMID:23035640",
           "verification_status": "unverified",
           "notes": "Poor walking economy is associated with the mobility-limitation/frailty pathway, but re-search confirmed no verified hard-outcome HR exists. Left unconvertible, tier C. Largely a mechanistic/intermediate marker.",
           "qualitative": true
@@ -4678,7 +4678,7 @@
           "followup_years": null,
           "study": "Cross-sectional and small cohort studies link slow submaximal VO2 on- and recovery-kinetics to functional mobility limitation and lower muscle strength in older adults.",
           "study_type": "prospective-cohort",
-          "citation": "Bell C, et al. Oxygen-uptake (VO2) kinetics and functional mobility performance in impaired older adults. J Gerontol A Biol Sci Med Sci. 2003;58(1):M36-M40. PMID:12560409",
+          "citation": "Alexander NB, Dengel DR, Olson RJ, Krajewski KM. Oxygen-uptake (VO2) kinetics and functional mobility performance in impaired older adults. J Gerontol A Biol Sci Med Sci. 2003;58(8):734-739. doi:10.1093/gerona/58.8.m734. PMID:12902532",
           "verification_status": "unverified",
           "notes": "Evidence is mechanistic/cross-sectional - slow VO2 kinetics relate to mobility limitation and muscle function in older and chronic-disease populations - but re-search confirmed no hard-outcome HR exists. Left unconvertible, tier C. Largely an intermediate physiologic marker.",
           "qualitative": true
@@ -4891,7 +4891,7 @@
           "followup_years": null,
           "study": "Hillebrand 2013, Europace, meta-analysis and dose-response meta-regression in populations without known CVD.",
           "study_type": "meta-analysis",
-          "citation": "Hillebrand S, et al. Heart rate variability and first cardiovascular event in populations without known cardiovascular disease: meta-analysis and dose-response meta-regression. Europace. 2013;15(5):742-749. doi:10.1093/europace/eus341. PMID:23425965",
+          "citation": "Hillebrand S, et al. Heart rate variability and first cardiovascular event in populations without known cardiovascular disease: meta-analysis and dose-response meta-regression. Europace. 2013;15(5):742-749. doi:10.1093/europace/eus341. PMID:23370966",
           "verification_status": "verified",
           "notes": "Pooled RR 1.35 (1.10-1.67) comparing lowest vs highest SDNN level for a first cardiovascular event in populations without known CVD (the commonly cited '~40% higher risk'). Conservatively converted with an above/below-median separation; the original studies' grouping was heterogeneous (medians/tertiles), so this is an approximate conversion. Observational."
         },
@@ -5755,7 +5755,7 @@
           "followup_years": 3,
           "study": "Xu 2022, Frontiers in Medicine, Chinese Longitudinal Healthy Longevity Survey, prospective cohort (164 incident frailty cases).",
           "study_type": "prospective-cohort",
-          "citation": "Xu W, Liang Y, Lin Z. Association between neutrophil-lymphocyte ratio and frailty: the Chinese Longitudinal Healthy Longevity Survey. Front Med (Lausanne). 2022;8:783077. doi:10.3389/fmed.2021.783077. PMID: 35083244.",
+          "citation": "Xu W, Liang Y, Lin Z. Association between neutrophil-lymphocyte ratio and frailty: the Chinese Longitudinal Healthy Longevity Survey. Front Med (Lausanne). 2022;8:783077. doi:10.3389/fmed.2021.783077. PMID: 35047530.",
           "verification_status": "verified",
           "notes": "VERIFIED against source: Xu 2022, CLHLS, 1,206 robust/pre-frail elders, 164 incident frailty cases over 3 years. NLR quartile 4 vs quartile 1 OR 2.06 (1.18-3.59) for incident frailty; dichotomized NLR>=3 gave OR 1.84 (1.14-2.97). Converted from the quartile contrast. Single-cohort, modest size, 3-year follow-up -- Tier C. NLR is a downstream stress/inflammation readout, not a causal frailty driver."
         }
@@ -6043,7 +6043,7 @@
           "followup_years": null,
           "study": "Xu 2018 dose-response meta-analysis (digestive-tract cancers); Mendelian randomization of homocysteine and hormone-related cancers.",
           "study_type": "meta-analysis",
-          "citation": "Xu Z et al. Homocysteine and digestive tract cancer risk: a dose-response meta-analysis. J Oncol. 2018;2018:3720684. doi:10.1155/2018/3720684. PMID: 30631354.",
+          "citation": "Xu Z et al. Homocysteine and digestive tract cancer risk: a dose-response meta-analysis. J Oncol. 2018;2018:3720684. doi:10.1155/2018/3720684. PMID: 30662463.",
           "verification_status": "unverified",
           "notes": "Searched specifically: homocysteine-cancer evidence is genuinely thin and heterogeneous. A dose-response meta-analysis found only a weak digestive-tract-cancer signal (~7% higher risk per 5 micromol/L) and the overall-cancer literature is dominated by case-control studies (subject to reverse causation, since tumors perturb one-carbon metabolism). Mendelian randomization found NO causal effect of homocysteine on hormone-related cancers. No coherent prospective overall-cancer incidence HR with usable CI exists -- left null rather than fabricate a pooled estimate. Honest emptiness.",
           "qualitative": true
@@ -7358,7 +7358,7 @@
           "followup_years": 16.7,
           "study": "Mons 2017, Am J Epidemiol, individual-participant-data meta-analysis of 2 prospective cohorts (NHS, ESTHER).",
           "study_type": "meta-analysis",
-          "citation": "Mons U, Muezzinler A, Schoettker B, et al. Leukocyte telomere length and all-cause, cardiovascular disease, and cancer mortality: results from individual-participant-data meta-analysis of 2 large prospective cohort studies. Am J Epidemiol 2017;185:1317-1326. doi:10.1093/aje/kwx006. PMID:28459970. PMC5860628.",
+          "citation": "Mons U, Muezzinler A, Schoettker B, et al. Leukocyte telomere length and all-cause, cardiovascular disease, and cancer mortality: results from individual-participant-data meta-analysis of 2 large prospective cohort studies. Am J Epidemiol 2017;185:1317-1326. doi:10.1093/aje/kww210. PMID:28459963. PMC5860628.",
           "verification_status": "verified",
           "notes": "RE-SOURCED: the previous cell carried an unverified quintile HR 1.10 (0.88-1.37). That figure is in fact reported by an identifiable primary source: Mons 2017 (Am J Epidemiol, individual-participant-data meta-analysis of the Nurses' Health Study and ESTHER, N=12,199, 1,111 cancer deaths, mean follow-up 16.7y) reports an age-adjusted shortest-vs-longest-QUINTILE leukocyte-telomere-length HR for CANCER mortality of 1.10 (0.88-1.37) - NOT statistically significant; the per-SD HR in the same paper is 0.98 (0.92-1.04, p=0.49). Citation and N corrected and verification upgraded to verified. Shorter telomeres show only a weak, non-significant association with cancer MORTALITY, whereas Mendelian randomization links genetically LONGER telomeres to HIGHER incidence of several cancers (melanoma, glioma, lung adenocarcinoma) - do not read 'risk' direction as 'longer telomeres protect against cancer'. Tier B (IPD meta-analysis of only 2 cohorts; null result)."
         },
@@ -8564,7 +8564,7 @@
           "followup_years": 8,
           "study": "Chaker L 2016, Neurology, prospective cohort (Rotterdam Study)",
           "study_type": "prospective-cohort",
-          "citation": "Chaker L, Wolters FJ, Bos D, et al. Thyroid function and the risk of dementia: the Rotterdam Study. Neurology 2016;87(16):1688-1695. doi:10.1212/WNL.0000000000003227 (PMID:27638923)",
+          "citation": "Chaker L, Wolters FJ, Bos D, et al. Thyroid function and the risk of dementia: the Rotterdam Study. Neurology 2016;87(16):1688-1695. doi:10.1212/WNL.0000000000003227 (PMID:27638924)",
           "verification_status": "verified",
           "notes": "CORRECTION: verified against Chaker 2016 (Rotterdam, n=9446, mean 8.0y, 601 dementia cases): higher free T4 associated with dementia HR 1.04 (1.01-1.07) per SD - a statistically significant association. The prior CI (0.93-1.16) was wrong (crossed 1); corrected to 1.01-1.07. Tier upgraded C->B (single strong large prospective cohort with a significant result). Reverse causation still possible.",
           "hr_per_sd": 1.04,
@@ -9807,9 +9807,9 @@
           "evidence_tier": "B",
           "n": 558,
           "followup_years": 3,
-          "study": "Cappola AR 2009, JCEM, prospective cohort (Women's Health and Aging Studies)",
+          "study": "Cappola AR 2009, J Gerontol A, prospective cohort (Women's Health and Aging Studies)",
           "study_type": "prospective-cohort",
-          "citation": "Cappola AR, Xue QL, Fried LP. Multiple hormonal deficiencies in anabolic hormones are associated with frailty in older women. J Clin Endocrinol Metab 2009;94(3):818-824. doi:10.1210/jc.2008-1718 (PMID:19066302)",
+          "citation": "Cappola AR, Xue QL, Fried LP. Multiple hormonal deficiencies in anabolic hormones are found in frail older women: the Women's Health and Aging studies. J Gerontol A Biol Sci Med Sci 2009;64(2):243-248. doi:10.1093/gerona/gln026 (PMID:19182229)",
           "verification_status": "approximate",
           "notes": "Cappola 2009 (Women's Health and Aging Studies) shows low IGF-1 clusters with low DHEA-S/testosterone and multiple anabolic-hormone deficits jointly predict frailty more strongly than any single hormone. The per-SD IGF-1 frailty HR 1.22 (1.07-1.39) is an approximate synthesis; the study emphasises the multi-deficit phenotype rather than a single per-SD IGF-1 HR. Note the directional conflict with cancer (higher IGF-1 = risk). Tier B.",
           "hr_per_sd": 1.22,
@@ -11425,7 +11425,7 @@
           "followup_years": null,
           "study": "No primary cohort reporting a usable incident-frailty hazard ratio for blood pressure was located.",
           "study_type": "prospective-cohort",
-          "citation": "No usable primary source. Vetrano DL et al. BMJ Open 2018;8(12):e024406 (doi:10.1136/bmjopen-2018-024406, PMID:30580267) is a cross-sectional prevalence meta-analysis (pooled OR 1.33, 0.94-1.89), not an incident-frailty study; Yu BY et al. J Nutr Health Aging 2024;28(5):100202 (PMID:38460319, CHARLS) reports SBP-trajectory associations with new-onset frailty but no usable per-contrast hazard ratio.",
+          "citation": "No usable primary source. Vetrano DL et al. BMJ Open 2018;8(12):e024406 (doi:10.1136/bmjopen-2018-024406, PMID:30593554) is a cross-sectional prevalence meta-analysis (pooled OR 1.33, 0.94-1.89), not an incident-frailty study; Yu BY et al. J Nutr Health Aging 2024;28(5):100202 (PMID:38460319, CHARLS) reports SBP-trajectory associations with new-onset frailty but no usable per-contrast hazard ratio.",
           "verification_status": "unverified",
           "notes": "No primary source reporting a usable incident-frailty hazard ratio for blood pressure could be located. Available evidence is cross-sectional (Vetrano 2018 pooled OR 1.33, 0.94-1.89) or reports only trajectory-class associations without a clean HR (Yu 2024, CHARLS). The BP-frailty relation is U-shaped and age-dependent (low BP marks frailty in the oldest-old). Cell nulled rather than carrying an unsourced figure.",
           "qualitative": true
@@ -12047,7 +12047,7 @@
           "followup_years": 12,
           "study": "Imahori Y et al. 2022, Alzheimers Dement, SNAC-K prospective cohort of older adults",
           "study_type": "prospective-cohort",
-          "citation": "Imahori Y, et al. Association of resting heart rate with cognitive decline and dementia in older adults: a population-based cohort study. Alzheimers Dement 2022;18(10):1779-1787. doi:10.1002/alz.12495. PMID:34786819",
+          "citation": "Imahori Y, et al. Association of resting heart rate with cognitive decline and dementia in older adults: a population-based cohort study. Alzheimers Dement 2022;18(10):1779-1787. doi:10.1002/alz.12495. PMID:34859936",
           "verification_status": "verified",
           "notes": "Imahori 2022 (SNAC-K; 2,147 dementia-free participants aged >=60, followed 2001-2004 to 2013-2016) reported a multi-adjusted HR of 1.55 (1.06-2.27) for incident dementia comparing resting heart rate >=80 vs 60-69 bpm, independent of cardiovascular disease; elevated RHR also predicted faster cognitive decline. HR/CI/N confirmed against source. Contrast uses heart-rate bands rather than symmetric quantiles, so kept categorical. Single cohort; reverse causation and shared vascular pathways plausible. Tier B."
         },
@@ -12359,7 +12359,7 @@
           "followup_years": 5,
           "study": "Xu H et al. 2021, Neurology, registry-based prospective cohort (Stockholm, n=329,822)",
           "study_type": "prospective-cohort",
-          "citation": "Xu H, Garcia-Ptacek S, Trevisan M, et al. Kidney function, kidney function decline, and the risk of dementia in older adults: a registry-based study. Neurology. 2021;96(24):e2956-e2965. doi:10.1212/WNL.0000000000012113. PMID:33952651",
+          "citation": "Xu H, Garcia-Ptacek S, Trevisan M, et al. Kidney function, kidney function decline, and the risk of dementia in older adults: a registry-based study. Neurology. 2021;96(24):e2956-e2965. doi:10.1212/WNL.0000000000012113. PMID:33952656",
           "verification_status": "approximate",
           "notes": "Source confirmed: single registry-based cohort of 329,822 Stockholm residents >=65y, median 5y follow-up, 18,983 incident dementia cases. It reports categorical HRs (eGFR 30-59 vs 90-104: HR 1.71, 95% CI 1.54-1.91; eGFR <30: HR 2.62, 95% CI 1.91-3.58), NOT a per-SD HR. The per-SD value here is an approximation from that dose-response gradient. study_type corrected from meta-analysis to prospective-cohort and N/follow-up corrected to the source; tier kept B (one very large cohort). Reduced kidney function is associated with higher dementia risk, plausibly via cerebral small-vessel disease."
         },
@@ -14606,7 +14606,7 @@
           "followup_years": 10.9,
           "study": "Yan 2021, J Am Heart Assoc, Sleep Heart Health Study community-based prospective cohort.",
           "study_type": "prospective-cohort",
-          "citation": "Yan B, Yang J, Zhao B, Fan Y, Wang W, Ma X. Objective sleep efficiency predicts cardiovascular disease in a community population: the Sleep Heart Health Study. J Am Heart Assoc. 2021;10(7):e016201. doi:10.1161/JAHA.120.016201. PMID:33728936",
+          "citation": "Yan B, Yang J, Zhao B, Fan Y, Wang W, Ma X. Objective sleep efficiency predicts cardiovascular disease in a community population: the Sleep Heart Health Study. J Am Heart Assoc. 2021;10(7):e016201. doi:10.1161/JAHA.120.016201. PMID:33719504",
           "verification_status": "verified",
           "notes": "VERIFIED to a primary source. Yan 2021 (Sleep Heart Health Study, n=3,810, mean 10.9y follow-up) found poor PSG-measured sleep efficiency (<80%) carried HR 1.34 (1.03-1.75) for the primary composite CVD outcome and HR 1.89 (1.22-2.91) for CVD mortality, vs efficient sleep (>=90%) as reference. The earlier 1.36 (1.10-1.70) representative range could not be tied to a single source and has been replaced with Yan 2021's incident-CVD figure. Bounded, left-skewed percentage analysed in clinical strata; flagged categorical. Single cohort, observational, residual confounding by sleep-disordered breathing; tier B."
         },
@@ -14736,7 +14736,7 @@
           "followup_years": 3.4,
           "study": "Osteoporotic Fractures in Men (MrOS) Sleep Study: slow-wave sleep and incident hypertension in older men.",
           "study_type": "prospective-cohort",
-          "citation": "Fung MM, Peters K, Redline S, et al. (Osteoporotic Fractures in Men Research Group). Decreased slow wave sleep increases risk of developing hypertension in elderly men. Hypertension. 2011;58(4):596-603. doi:10.1161/HYPERTENSIONAHA.111.174409. PMID:21876074",
+          "citation": "Fung MM, Peters K, Redline S, et al. (Osteoporotic Fractures in Men Research Group). Decreased slow wave sleep increases risk of developing hypertension in elderly men. Hypertension. 2011;58(4):596-603. doi:10.1161/HYPERTENSIONAHA.111.174409. PMID:21876072",
           "verification_status": "verified",
           "notes": "CORRECTION: native value updated to the published Fung 2011 figure - odds ratio 1.83 (1.18-2.85) for lowest vs highest quartile of slow-wave sleep, incident hypertension over mean 3.4y in 784 older men (243 incident cases). The earlier 1.27 (1.03-1.57) could not be sourced. NOTE the endpoint is incident HYPERTENSION (an OR), not hard CVD events, and the association was independent of sleep duration and partly of sleep-disordered breathing. Broader hard-CVD evidence for slow-wave sleep specifically is thin. Skewed, age-dominated exposure analysed in quartiles; flagged categorical. Tier C."
         },
@@ -15086,7 +15086,7 @@
           "study_type": "prospective-cohort",
           "citation": "Windred DP, Burns AC, Lane JM, et al. Sleep regularity is a stronger predictor of mortality risk than sleep duration: a prospective cohort study. Sleep. 2024;47(1):zsad253. doi:10.1093/sleep/zsad253. PMID:37738616",
           "verification_status": "verified",
-          "notes": "CORRECTION: n corrected to 60,977 (was 88,975) and follow-up to mean 6.3y (was 7.1). Windred 2024 reports a fully-adjusted HR of 0.70 (0.59-0.83) for the MOST regular vs LEAST regular SRI quintile (30% lower mortality); expressed in the cell's risk direction this inverts to ~1.43 (1.20-1.69) for least-vs-most regular. The earlier 1.53 (1.41-1.66) appears to have been carried over from the Cavailles 2024 dementia figure and is not Windred's mortality estimate. Sleep regularity predicted mortality more strongly than sleep duration. Bounded 0-100 index analysed in quintiles; flagged categorical. Single principal cohort, observational; tier B."
+          "notes": "CORRECTION: n corrected to 60,977 (was 88,975) and follow-up to mean 6.3y (was 7.1). Windred 2024 reports a fully-adjusted HR of 0.70 (0.59-0.83) for the MOST regular vs LEAST regular SRI quintile (30% lower mortality); expressed in the cell's risk direction this inverts to ~1.43 (1.20-1.69) for least-vs-most regular. The earlier 1.53 (1.41-1.66) appears to have been carried over from the Yiallourou 2024 dementia figure and is not Windred's mortality estimate. Sleep regularity predicted mortality more strongly than sleep duration. Bounded 0-100 index analysed in quintiles; flagged categorical. Single principal cohort, observational; tier B."
         },
         "cvd": {
           "hr": 1.26,
@@ -15145,9 +15145,9 @@
           "evidence_tier": "C",
           "n": 88094,
           "followup_years": 7.2,
-          "study": "Cavaillès 2024, Neurology: UK Biobank accelerometer-derived Sleep Regularity Index and incident dementia.",
+          "study": "Yiallourou 2024, Neurology: UK Biobank accelerometer-derived Sleep Regularity Index and incident dementia.",
           "study_type": "prospective-cohort",
-          "citation": "Cavaillès C, Wallace ML, Berr C, et al. Association of sleep regularity with incident dementia. Neurology. 2024;103(1):e209533. doi:10.1212/WNL.0000000000209533. PMID:38889384",
+          "citation": "Yiallourou SR, Cribb L, Cavuoto MG, et al. Association of the Sleep Regularity Index with incident dementia and brain volume. Neurology. 2024;102(2):e208029. doi:10.1212/WNL.0000000000208029. PMID:38165323",
           "verification_status": "verified",
           "notes": "UK Biobank found the least regular sleepers had ~1.5x higher incident dementia vs more regular sleepers, with a non-linear dose-response that plateaued at higher regularity. The contrast is across quintiles of a bounded, non-normal index with a non-linear shape, so a per-SD slope is not defensible; flagged categorical. Single cohort, short follow-up, possible reverse causation (prodromal dementia disrupting sleep timing); tier C."
         },
@@ -16724,7 +16724,7 @@
           "followup_years": 18.8,
           "study": "Sun Y et al. 2024, J Endocr Soc, NHANES iron-biomarker cohort -- but TIBC not analysed as an independent mortality predictor",
           "study_type": "prospective-cohort",
-          "citation": "Sun Y, Peng W, Lin S, Cui J, Lu J. Iron metabolic biomarkers and the mortality risk in the general population: a nationwide population-based cohort study. J Endocr Soc. 2024;8(6):bvae063. doi:10.1210/jendso/bvae063. PMID:38660596.",
+          "citation": "Sun Y, Peng W, Lin S, Cui J, Lu J. Iron metabolic biomarkers and the mortality risk in the general population: a nationwide population-based cohort study. J Endocr Soc. 2024;8(6):bvae063. doi:10.1210/jendso/bvae063. PMID:38623382.",
           "verification_status": "unverified",
           "notes": "CORRECTION / could-not-verify: the cited Sun 2024 J Endocr Soc paper (NHANES, 29,166 adults, median 18.83-year follow-up) was located and read, but it reports mortality hazard ratios only for serum ferritin and transferrin saturation -- TIBC is used solely as an input to calculate TSAT and is NOT analysed as an independent mortality predictor. The prior figures (hr 1.4, 1.22-1.6, lowest vs highest TIBC quartile) therefore cannot be sourced to this citation, and no other robust general-population prospective TIBC-quartile mortality HR was located. Per fact-checking rules, hr / ci set to null; low TIBC plausibly tracks inflammation, malnutrition and hepatic dysfunction (transferrin is a negative acute-phase reactant) rather than iron status, but a defensible HR does not exist.",
           "qualitative": true
@@ -16746,7 +16746,7 @@
           "followup_years": 18.8,
           "study": "Sun Y et al. 2024, J Endocr Soc, NHANES iron-biomarker cohort -- TIBC not analysed as an independent mortality predictor",
           "study_type": "prospective-cohort",
-          "citation": "Sun Y, Peng W, Lin S, Cui J, Lu J. Iron metabolic biomarkers and the mortality risk in the general population: a nationwide population-based cohort study. J Endocr Soc. 2024;8(6):bvae063. doi:10.1210/jendso/bvae063. PMID:38660596.",
+          "citation": "Sun Y, Peng W, Lin S, Cui J, Lu J. Iron metabolic biomarkers and the mortality risk in the general population: a nationwide population-based cohort study. J Endocr Soc. 2024;8(6):bvae063. doi:10.1210/jendso/bvae063. PMID:38623382.",
           "verification_status": "unverified",
           "notes": "CORRECTION / could-not-verify: as with the TIBC all-cause cell, the cited Sun 2024 J Endocr Soc paper reports cardiovascular-mortality HRs only for serum ferritin and transferrin saturation, not for TIBC as an independent predictor. The prior figures (hr 1.3, 1.1-1.54, lowest vs highest TIBC quartile) cannot be sourced to this citation, and no other robust general-population prospective TIBC-quartile CVD-mortality HR was located. Per fact-checking rules, hr / ci set to null. TIBC is a weaker, more confounded marker than transferrin saturation.",
           "qualitative": true
